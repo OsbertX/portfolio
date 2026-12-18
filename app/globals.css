@@ -382,3 +382,10 @@ body{font-size:15px;letter-spacing:-.018em}
  .hero-actions .button{padding:12px 13px}.social-row{gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Explicit portrait image stacking and sizing */
+.portrait-frame{position:relative;isolation:isolate;overflow:hidden}
+.portrait-frame .profile-photo{position:absolute!important;inset:0!important;z-index:1!important;display:block;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 24%!important;opacity:1!important;visibility:visible!important}
+.portrait-frame .portrait-shade{position:absolute;inset:43% 0 0;z-index:2;pointer-events:none}
+.portrait-frame .portrait-caption{z-index:3}
