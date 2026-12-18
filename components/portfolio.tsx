@@ -256,7 +256,7 @@ export default function Portfolio() {
             <a className="button button-primary" href={"mailto:" + email + "?subject=Portfolio%20enquiry"}> <Mail size={17} /> Email me</a>
             <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
           </div>
-          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>
+          <a className="email-line" href={"mailto:" + email}>{email} <ArrowUpRight size={15} /></a>
           <p className="email-line"><a href={"tel:" + phone.replace(/\s/g, "")}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
