@@ -85,7 +85,7 @@ export const skillGroups = [
   {
     title: "Software development",
     description: "Application development, programming fundamentals, and practical product engineering.",
-    skills: ["Java", "TypeScript", "JavaScript", "React Native", "Node.js"]
+    skills: ["Python", "JavaScript", "PHP", "C/C++", "React", "Node.js", "Express.js"]
   },
   {
     title: "AI & data",
@@ -95,11 +95,11 @@ export const skillGroups = [
   {
     title: "Databases & systems",
     description: "Application data, geospatial information, APIs, and system reliability.",
-    skills: ["PostgreSQL", "PostGIS", "SQL", "REST APIs", "Synchronization"]
+    skills: ["MySQL", "PostgreSQL", "PostGIS", "SQL", "REST APIs"]
   },
   {
     title: "Tools & workflow",
     description: "Collaborative development and modern engineering practices.",
-    skills: ["Git", "GitHub", "Docker", "VS Code", "Testing"]
+    skills: ["Git", "GitHub", "Vercel", "Render", "Troubleshooting", "System maintenance"]
   }
 ];
