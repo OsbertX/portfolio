@@ -147,3 +147,89 @@ button{font:inherit}
 .hero-visual .chip-right{right:-5%;top:48%}
 .hero-visual .chip-bottom{bottom:40px;left:-2%}
 @media(max-width:680px){.hero-visual{height:370px}.portrait-frame{width:250px;height:335px}.hero-visual .chip-top{left:0;top:12px}.hero-visual .chip-right{right:-2%;top:46%}.hero-visual .chip-bottom{left:0;bottom:14px}}
+
+
+/* Premium portfolio refresh */
+:root{--bg:#070a12;--panel:#0d1422;--panel2:#121d30;--text:#f4f7ff;--muted:#a3afc4;--subtle:#718099;--line:rgba(160,180,215,.14);--blue:#83b5ff;--violet:#b5a0ff}
+body{font-size:15px;letter-spacing:-.01em}
+.site{background:radial-gradient(ellipse at 76% 8%,rgba(66,112,204,.17),transparent 31%),radial-gradient(ellipse at 10% 55%,rgba(115,76,190,.07),transparent 28%),var(--bg)}
+.section-wrap,.topbar{width:min(1180px,calc(100% - 88px))}
+.topbar{height:88px;border-bottom-color:rgba(160,180,215,.12)}
+.brand{font-size:12px;letter-spacing:.19em}
+.brand-mark{width:38px;height:38px;border-radius:12px;box-shadow:inset 0 0 18px rgba(114,170,255,.1)}
+.nav-links{gap:34px;font-size:12px;color:#aebbd0}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:#fff}
+.button{padding:13px 19px;border-radius:9px;font-size:12px}
+.button-primary{background:linear-gradient(115deg,#4b91f8,#8065e9);box-shadow:0 12px 34px rgba(75,119,226,.25)}
+.button-outline{border-color:rgba(160,180,215,.22);background:rgba(255,255,255,.035)}
+.hero{min-height:700px;grid-template-columns:1.1fr .9fr;gap:60px;padding-top:50px;padding-bottom:100px}
+.hero-copy{max-width:650px}
+.eyebrow{padding:9px 14px;margin-bottom:32px;letter-spacing:.14em}
+.hero h1{font-size:clamp(48px,6vw,78px);line-height:1.02;letter-spacing:-.075em}
+.hero h2{font-size:clamp(17px,1.8vw,21px);margin-top:23px;color:#d8e2f4}
+.hero-description{font-size:14px;max-width:540px;line-height:2;color:#aab7cc}
+.hero-actions{margin-top:32px;gap:13px}
+.social-row{gap:26px;margin-top:39px}
+.social-row a{font-size:12px}
+.hero-visual{height:500px}
+.portrait-frame{width:min(100%,350px);height:455px;border-radius:22px;border-color:rgba(143,182,255,.36);box-shadow:0 35px 100px rgba(0,0,0,.48),0 0 75px rgba(70,120,220,.18)}
+.profile-photo{object-fit:cover;object-position:center 24%}
+.portrait-shade{background:linear-gradient(180deg,transparent 48%,rgba(5,9,17,.88))}
+.portrait-caption{font-size:8px;letter-spacing:.1em}
+.float-chip{padding:12px 15px;border-radius:10px;background:rgba(13,21,36,.94);backdrop-filter:blur(16px);font-size:11px}
+.hero-visual .chip-top{left:-5%;top:50px}.hero-visual .chip-right{right:-8%;top:47%}.hero-visual .chip-bottom{left:-5%;bottom:40px}
+.proof-strip{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof-strip>div{display:flex;flex-direction:column;gap:4px;padding:3px 26px;border-right:1px solid var(--line)}
+.proof-strip>div:first-child{padding-left:0}.proof-strip>div:last-child{border:0}
+.proof-strip strong{font-size:25px;line-height:1.2;letter-spacing:-.05em;color:#eaf1ff}
+.proof-strip span{font-size:10px;color:var(--muted);letter-spacing:.03em}
+.about-section,.skills-section,.projects-section,.journey-section{padding-top:118px}
+.section-heading{margin-bottom:44px}
+.section-heading h2,.contact-panel h2{font-size:clamp(34px,4.2vw,52px);letter-spacing:-.065em}
+.section-kicker{font-size:10px;letter-spacing:.16em}
+.about-grid{gap:100px}
+.about-copy .lead{font-size:19px;line-height:1.8;color:#e7edfa}
+.about-copy p{font-size:14px;line-height:2.05}
+.about-note{padding:32px;border-radius:16px;background:linear-gradient(145deg,rgba(22,35,58,.88),rgba(10,16,28,.9));box-shadow:0 20px 65px rgba(0,0,0,.12)}
+.about-note h3{font-size:22px}
+.about-note p{font-size:13px}
+.skills-grid{gap:16px}
+.skill-card{padding:25px 23px;border-radius:14px;background:linear-gradient(145deg,rgba(17,27,45,.92),rgba(10,16,28,.85));min-height:235px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.skill-card:hover{transform:translateY(-5px);border-color:rgba(131,181,255,.35);box-shadow:0 20px 45px rgba(0,0,0,.18)}
+.skill-card h3{font-size:16px}
+.skill-card p,.project-card>p{font-size:12px;line-height:1.9}
+.tag{font-size:10px;padding:6px 9px;border-radius:6px}
+.project-heading{align-items:end}
+.filter-row{gap:9px;margin-bottom:24px}
+.filter{padding:9px 15px;border-radius:8px;font-size:11px;transition:all .2s}
+.projects-grid{gap:18px}
+.project-card{padding:21px;border-radius:15px;background:linear-gradient(150deg,rgba(17,27,46,.96),rgba(9,15,26,.96));transition:transform .25s,border-color .25s,box-shadow .25s}
+.project-card:hover{transform:translateY(-5px);border-color:rgba(131,181,255,.42);box-shadow:0 22px 55px rgba(0,0,0,.2)}
+.project-art{height:165px;border-radius:10px;margin:19px 0;background:radial-gradient(ellipse at 50% 45%,rgba(78,133,230,.28),transparent 63%),linear-gradient(135deg,#142441,#0b1220)}
+.art-orbit{width:155px;height:95px;border-color:rgba(143,182,255,.38)}
+.art-symbol{font-size:58px}
+.project-card h3{font-size:21px;margin:10px 0}
+.project-card>p{min-height:75px;color:#aab7cc}
+.project-link{font-size:11px}
+.journey-section{padding-bottom:105px}
+.journey-card{padding:29px 0;gap:20px}
+.journey-card h3{font-size:19px}
+.journey-card p{font-size:12px;line-height:2}
+.journey-badge{padding:6px 10px;border-radius:6px}
+.contact-section{padding-bottom:90px}
+.contact-panel{padding:70px 65px;border-radius:20px;background:radial-gradient(ellipse at 92% 0%,rgba(87,120,208,.25),transparent 46%),linear-gradient(125deg,#121f37,#0b1220);box-shadow:0 30px 90px rgba(0,0,0,.18)}
+.contact-panel h2{font-size:clamp(38px,5vw,58px)}
+.contact-panel>p{font-size:14px;line-height:2}
+.footer{min-height:115px}
+.footer p{font-size:11px}
+.light{--bg:#f5f7fc;--panel:#fff;--panel2:#edf2fa;--text:#142033;--muted:#53627a;--subtle:#7b879a;--line:rgba(40,61,91,.15)}
+.light .proof-strip strong{color:#1a2b46}
+.light .about-copy .lead{color:#253651}
+.light .skill-card,.light .project-card{background:linear-gradient(145deg,#fff,#f4f7fc);box-shadow:0 12px 35px rgba(30,55,90,.045)}
+.light .project-card>p{color:#53627a}
+.light .contact-panel{background:radial-gradient(ellipse at 90% 5%,rgba(87,120,208,.14),transparent 45%),linear-gradient(125deg,#eaf1fc,#f7f9fd)}
+@media(max-width:900px){.section-wrap,.topbar{width:min(100% - 52px,760px)}.hero{gap:25px;min-height:640px}.hero h1{font-size:clamp(43px,6vw,60px)}.portrait-frame{width:300px;height:405px}.about-grid{gap:42px}.proof-strip>div{padding-inline:17px}}
+@media(max-width:680px){.section-wrap,.topbar{width:min(100% - 38px,540px)}.topbar{height:72px}.hero{padding-top:66px;padding-bottom:80px;gap:12px}.hero h1{font-size:clamp(43px,11vw,60px)}.hero-description{font-size:13px}.hero-visual{height:385px;margin-top:8px}.portrait-frame{width:260px;height:350px}.hero-visual .chip-top{left:-1%;top:12px}.hero-visual .chip-right{right:-1%;top:46%}.hero-visual .chip-bottom{left:-1%;bottom:15px}.proof-strip{grid-template-columns:repeat(2,1fr);row-gap:20px;padding:23px 0}.proof-strip>div{padding:3px 15px}.proof-strip>div:nth-child(2){border:0}.proof-strip>div:nth-child(3){padding-left:0}.proof-strip strong{font-size:22px}.about-section,.skills-section,.projects-section,.journey-section{padding-top:82px}.section-heading{margin-bottom:32px}.section-heading h2{font-size:36px}.about-grid{gap:25px}.about-copy .lead{font-size:17px}.skills-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:19px 15px;min-height:225px}.projects-grid{gap:13px}.project-card{padding:17px}.project-art{height:150px}.project-card h3{font-size:19px}.project-card>p{min-height:0}.journey-section{padding-bottom:75px}.journey-card{padding:23px 0}.contact-panel{padding:43px 25px;border-radius:16px}.contact-panel h2{font-size:38px}.contact-panel>p{font-size:13px}.footer{min-height:100px}}
+@media(max-width:390px){.section-wrap,.topbar{width:calc(100% - 30px)}.skills-grid{grid-template-columns:1fr}.hero-actions .button{padding:12px 13px}.proof-strip span{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
