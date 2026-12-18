@@ -20,6 +20,8 @@ import { projects, skillGroups, type Project } from "@/data/projects";
 
 const email = "osbertaygemang@gmail.com";
 const github = "https://github.com/OsbertX";
+const linkedin = "https://www.linkedin.com/in/%F0%9D%90%8E%F0%9D%90%AC%F0%9D%90%9B%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%80%F0%9D%90%A0%F0%9D%90%B2%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%89%F0%9D%90%AB-b0b47835a";
+const phone = "+233 55 825 6841";
 
 const filters = ["All", "Software", "AI & Data", "Academic"];
 
@@ -43,7 +45,7 @@ export default function Portfolio() {
     ["About", "#about"],
     ["Skills", "#skills"],
     ["Projects", "#projects"],
-    ["Journey", "#journey"],
+    ["Experience", "#journey"],
     ["Contact", "#contact"]
   ];
 
@@ -82,7 +84,7 @@ export default function Portfolio() {
           <div className="eyebrow"><span className="status-dot" /> OPEN TO INTERNSHIP & CAREER OPPORTUNITIES</div>
           <p className="hero-pretitle">Hello, I&apos;m</p>
           <h1>Osbert Agyemang <span>Jr.</span></h1>
-          <h2>Software Developer <span className="accent">·</span> Digital Solutions Specialist <span className="accent">·</span> AI Engineer</h2>
+          <h2>Software Developer <span className="accent">·</span> Full-Stack Developer</h2>
           <p className="hero-description">
             I&apos;m a computer science student interested in building useful software,
             solving real-world problems, and exploring how intelligent technologies
@@ -159,7 +161,7 @@ export default function Portfolio() {
         <div className="section-heading">
           <span className="section-kicker">02 / CAPABILITIES</span>
           <h2>Tools I use to <span className="gradient-text">bring ideas to life.</span></h2>
-          <p className="section-intro">A growing toolkit across software engineering, data, and intelligent systems.</p>
+          <p className="section-intro">A practical toolkit across application development, databases, and IT support.</p>
         </div>
         <div className="skills-grid">
           {skillGroups.map((group, index) => (
@@ -228,7 +230,7 @@ export default function Portfolio() {
           </div>
           <div className="journey-badge">IN PROGRESS</div>
         </div>
-        <p className="fine-print">Institution name, programme dates, certificates, and employment history can be added when confirmed.</p>
+        
       </section>
 
       <section className="section-wrap contact-section" id="contact">
@@ -241,7 +243,7 @@ export default function Portfolio() {
             <a className="button button-primary" href={`mailto:${email}?subject=Portfolio%20enquiry`}> <Mail size={17} /> Email me</a>
             <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
           </div>
-          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>
+          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>\n          <p className="email-line"><a href={`tel:${phone.replace(/\\s/g, "")}`}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
