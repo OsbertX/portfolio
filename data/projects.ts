@@ -70,7 +70,7 @@ export const projects: Project[] = [
     featured: true
   },
   {
-    number: "05",
+    number: "06",
     title: "Synthetic Dataset Generator",
     category: "Artificial Intelligence · Data Engineering",
     description:
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     featured: true
   },
   {
-    number: "06",
+    number: "07",
     title: "Virtual AI Humanoid Agent",
     category: "Artificial Intelligence",
     description:
