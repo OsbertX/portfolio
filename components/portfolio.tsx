@@ -96,7 +96,7 @@ export default function Portfolio() {
           <div className="social-row">
             <a href={github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
             <a href={linkedin} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> LinkedIn</a>
-            <a href={`mailto:${email}`}><Mail size={17} /> Email</a>
+            <a href={"mailto:" + email}><Mail size={17} /> Email</a>
           </div>
         </motion.div>
 
@@ -253,11 +253,11 @@ export default function Portfolio() {
           <h2>Have an opportunity<br />or an idea to <span className="gradient-text">build?</span></h2>
           <p>I&apos;m interested in software development internships, entry-level opportunities, meaningful collaborations, and projects that create practical impact.</p>
           <div className="contact-actions">
-            <a className="button button-primary" href={`mailto:${email}?subject=Portfolio%20enquiry`}> <Mail size={17} /> Email me</a>
+            <a className="button button-primary" href={"mailto:" + email + "?subject=Portfolio%20enquiry"}> <Mail size={17} /> Email me</a>
             <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
           </div>
           <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>
-          <p className="email-line"><a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
+          <p className="email-line"><a href={"tel:" + phone.replace(/\s/g, "")}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
