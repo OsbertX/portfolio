@@ -191,7 +191,7 @@ export default function Portfolio() {
         <div className="projects-grid">
           {visibleProjects.map((project, index) => (
             <motion.article className="project-card" key={project.number} layout initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.06 }}>
-              <div className="project-top"><span className="project-number">{project.number} / 05</span><span className="project-status"><i />{project.status}</span></div>
+              <div className="project-top"><span className="project-number">{project.number} / 06</span><span className="project-status"><i />{project.status}</span></div>
               <div className="project-art"><div className="art-orbit" /><div className="art-symbol">{project.number === "01" ? "⌂" : project.number === "02" ? "↔" : project.number === "03" ? "◈" : project.number === "04" ? "✳" : "{ }"}</div><span className="art-label">OSBERTX / PROJECT {project.number}</span></div>
               <span className="project-category">{project.category}</span>
               <h3>{project.title}</h3>
