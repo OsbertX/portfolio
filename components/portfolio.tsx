@@ -7,10 +7,8 @@ import {
   ArrowRight,
   ArrowUpRight,
   BriefcaseBusiness,
-  Check,
   Code2,
   Github,
-  Linkedin,
   Mail,
   Menu,
   Moon,
@@ -22,7 +20,6 @@ import { projects, skillGroups, type Project } from "@/data/projects";
 
 const email = "osbertaygemang@gmail.com";
 const github = "https://github.com/OsbertX";
-const linkedin = "https://www.linkedin.com/";
 
 const filters = ["All", "Software", "AI & Data", "Academic"];
 
@@ -97,7 +94,6 @@ export default function Portfolio() {
           </div>
           <div className="social-row">
             <a href={github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
-            <a href={linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a>
             <a href={`mailto:${email}`}><Mail size={17} /> Email</a>
           </div>
         </motion.div>
