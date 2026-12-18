@@ -102,23 +102,18 @@ export default function Portfolio() {
 
         <motion.div
           className="hero-visual"
-          initial={{ opacity: 0, scale: 0.94 }}
+          initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.12 }}
         >
-          <div className="visual-grid" />
-          <div className="orbit orbit-a" />
-          <div className="orbit orbit-b" />
-          <div className="profile-core">
-            <div className="core-icon"><Code2 size={45} strokeWidth={1.35} /></div>
-            <span className="core-label">BUILD · LEARN · CREATE</span>
-            <strong>OSBERT<span>X</span></strong>
-            <small>Turning ideas into digital solutions.</small>
+          <div className="portrait-frame">
+            <img className="profile-photo" src="/images/osbert-profile.webp" alt="Osbert Agyemang" fetchPriority="high" />
+            <div className="portrait-shade" />
+            <div className="portrait-caption"><span className="status-dot" /><span>OSBERT AGYEMANG · SOFTWARE DEVELOPER</span></div>
           </div>
           <div className="float-chip chip-top"><Code2 size={15} /> Software</div>
           <div className="float-chip chip-right"><Sparkles size={15} /> AI & Innovation</div>
           <div className="float-chip chip-bottom"><BriefcaseBusiness size={15} /> Digital solutions</div>
-          <div className="visual-caption">Curiosity-driven. Solution-focused.</div>
         </motion.div>
         <a className="scroll-cue" href="#about"><ArrowDown size={15} /> SCROLL TO EXPLORE</a>
       </section>
