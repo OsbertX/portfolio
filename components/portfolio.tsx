@@ -256,8 +256,8 @@ export default function Portfolio() {
             <a className="button button-primary" href="mailto:osbertaygemang@gmail.com?subject=Portfolio%20enquiry"> <Mail size={17} /> Email me</a>
             <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
           </div>
-          <a className="email-line" href={"mailto:" + email}>{email} <ArrowUpRight size={15} /></a>
-          <p className="email-line"><a href="tel:+233558256841">{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
+          <a className="email-line" href="mailto:osbertaygemang@gmail.com">osbertaygemang@gmail.com <ArrowUpRight size={15} /></a>
+          <p className="email-line"><a href="tel:+233558256841">+233 55 825 6841</a> · <a href="https://www.linkedin.com/in/%F0%9D%90%8E%F0%9D%90%AC%F0%9D%90%9B%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%80%F0%9D%90%A0%F0%9D%90%B2%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%89%F0%9D%90%AB-b0b47835a" target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
