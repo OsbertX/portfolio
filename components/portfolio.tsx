@@ -86,9 +86,8 @@ export default function Portfolio() {
           <h1>Osbert Agyemang <span>Jr.</span></h1>
           <h2>Software Developer <span className="accent">·</span> Full-Stack Developer</h2>
           <p className="hero-description">
-            I&apos;m a computer science student interested in building useful software,
-            solving real-world problems, and exploring how intelligent technologies
-            can make digital solutions more accessible.
+            I&apos;m a final-year Computer Science student at the University of Cape Coast,
+            building practical digital solutions through software development and hands-on IT experience.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <ArrowRight size={17} /></a>
@@ -96,6 +95,7 @@ export default function Portfolio() {
           </div>
           <div className="social-row">
             <a href={github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
+            <a href={linkedin} target="_blank" rel="noreferrer"><ArrowUpRight size={17} /> LinkedIn</a>
             <a href={`mailto:${email}`}><Mail size={17} /> Email</a>
           </div>
         </motion.div>
@@ -131,19 +131,18 @@ export default function Portfolio() {
         <div className="about-grid">
           <div className="about-copy">
             <p className="lead">
-              I&apos;m Osbert, a computer science student and aspiring software
-              developer focused on turning ideas into practical technology.
+              I&apos;m Osbert, a final-year Computer Science student at the University
+              of Cape Coast with an interest in building practical, user-focused software.
             </p>
             <p>
-              My interests span full-stack software development, digital product
-              creation, artificial intelligence, and systems that solve everyday
-              challenges. I enjoy learning by building, collaborating with others,
-              and improving my engineering skills through practical projects.
+              My work and learning span full-stack development, databases, digital
+              product creation, and IT operations. I use practical projects to
+              strengthen my programming and problem-solving skills.
             </p>
             <p>
-              I&apos;m currently developing my technical portfolio and seeking
-              opportunities to contribute, learn from experienced teams, and grow
-              into a well-rounded engineer.
+              I have also gained hands-on experience supporting users and institutional
+              information systems during an IT Support internship with the University
+              of Cape Coast&apos;s MIS unit.
             </p>
             <a className="text-link" href="#contact">Let&apos;s connect <ArrowUpRight size={16} /></a>
           </div>
@@ -193,7 +192,7 @@ export default function Portfolio() {
         <div className="projects-grid">
           {visibleProjects.map((project, index) => (
             <motion.article className="project-card" key={project.number} layout initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.06 }}>
-              <div className="project-top"><span className="project-number">{project.number} / 06</span><span className="project-status"><i />{project.status}</span></div>
+              <div className="project-top"><span className="project-number">{project.number} / {String(projects.length).padStart(2, "0")}</span><span className="project-status"><i />{project.status}</span></div>
               <div className="project-art"><div className="art-orbit" /><div className="art-symbol">{project.number === "01" ? "⌂" : project.number === "02" ? "↔" : project.number === "03" ? "◈" : project.number === "04" ? "✳" : "{ }"}</div><span className="art-label">OSBERTX / PROJECT {project.number}</span></div>
               <span className="project-category">{project.category}</span>
               <h3>{project.title}</h3>
@@ -215,11 +214,30 @@ export default function Portfolio() {
           <div className="journey-marker"><span /></div>
           <div>
             <span className="section-kicker">EDUCATION</span>
-            <h3>Computer Science</h3>
-            <p className="journey-meta">Tertiary education · Ghana</p>
-            <p>Developing a foundation in computing, programming, software engineering, and problem-solving through coursework and collaborative projects.</p>
+            <h3>BSc Computer Science</h3>
+            <p className="journey-meta">University of Cape Coast · Expected graduation 2027</p>
+            <p>Final-year student building a foundation in programming, software engineering, databases, and practical problem-solving.</p>
           </div>
           <div className="journey-badge">CURRENT</div>
+        </div>
+        <div className="journey-card">
+          <div className="journey-marker"><span /></div>
+          <div>
+            <span className="section-kicker">PROFESSIONAL EXPERIENCE</span>
+            <h3>IT Support Intern — MIS</h3>
+            <p className="journey-meta">University of Cape Coast · Cape Coast, Ghana · 2026</p>
+            <p>Supported hardware and software troubleshooting, system installation and configuration, routine maintenance, user assistance, and day-to-day institutional IT operations.</p>
+          </div>
+          <div className="journey-badge">2026</div>
+        </div>
+        <div className="journey-card">
+          <div className="journey-marker"><span /></div>
+          <div>
+            <span className="section-kicker">CERTIFICATIONS</span>
+            <h3>Google AI credentials</h3>
+            <p><a href="https://www.coursera.org/account/accomplishments/specialization/OX8UZWCEI0T5" target="_blank" rel="noreferrer">Google AI Essentials Specialization</a> · <a href="https://www.coursera.org/account/accomplishments/specialization/P8152NMSPJXS" target="_blank" rel="noreferrer">Google AI Professional Certificate</a> · <a href="https://www.coursera.org/account/accomplishments/specialization/RJQGU9IOMHHQ" target="_blank" rel="noreferrer">Google Prompting Essentials Specialization</a></p>
+          </div>
+          <div className="journey-badge">COMPLETED</div>
         </div>
         <div className="journey-card">
           <div className="journey-marker"><span /></div>
@@ -243,7 +261,8 @@ export default function Portfolio() {
             <a className="button button-primary" href={`mailto:${email}?subject=Portfolio%20enquiry`}> <Mail size={17} /> Email me</a>
             <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
           </div>
-          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>\n          <p className="email-line"><a href={`tel:${phone.replace(/\\s/g, "")}`}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
+          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>
+          <p className="email-line"><a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
