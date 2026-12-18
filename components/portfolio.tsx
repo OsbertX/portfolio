@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import {
   ArrowDown,
   ArrowRight,
@@ -18,10 +19,8 @@ import {
 } from "lucide-react";
 import { projects, skillGroups, type Project } from "@/data/projects";
 
-const email = "osbertaygemang@gmail.com";
 const github = "https://github.com/OsbertX";
 const linkedin = "https://www.linkedin.com/in/%F0%9D%90%8E%F0%9D%90%AC%F0%9D%90%9B%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%80%F0%9D%90%A0%F0%9D%90%B2%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%89%F0%9D%90%AB-b0b47835a";
-const phone = "+233 55 825 6841";
 
 const filters = ["All", "Software", "AI & Data", "Academic"];
 
@@ -107,7 +106,7 @@ export default function Portfolio() {
           transition={{ duration: 0.8, delay: 0.12 }}
         >
           <div className="portrait-frame">
-            <img className="profile-photo" src="/images/osbert-profile.webp" alt="Osbert Agyemang" fetchPriority="high" />
+            <Image className="profile-photo" src="/images/osbert-profile.webp" alt="Osbert Agyemang" fill priority sizes="(max-width: 680px) 250px, 310px" />
             <div className="portrait-shade" />
             <div className="portrait-caption"><span className="status-dot" /><span>OSBERT AGYEMANG · SOFTWARE DEVELOPER</span></div>
           </div>
@@ -116,6 +115,13 @@ export default function Portfolio() {
           <div className="float-chip chip-bottom"><BriefcaseBusiness size={15} /> Digital solutions</div>
         </motion.div>
         <a className="scroll-cue" href="#about"><ArrowDown size={15} /> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section className="section-wrap proof-strip" aria-label="Portfolio highlights">
+        <div><strong>2027</strong><span>Expected graduation</span></div>
+        <div><strong>3+</strong><span>Google AI credentials</span></div>
+        <div><strong>7</strong><span>Projects & explorations</span></div>
+        <div><strong>Ghana</strong><span>Based in Cape Coast</span></div>
       </section>
 
       <section className="section-wrap about-section" id="about">
@@ -253,11 +259,11 @@ export default function Portfolio() {
           <h2>Have an opportunity<br />or an idea to <span className="gradient-text">build?</span></h2>
           <p>I&apos;m interested in software development internships, entry-level opportunities, meaningful collaborations, and projects that create practical impact.</p>
           <div className="contact-actions">
-            <a className="button button-primary" href={ "mailto:osbertaygemang@gmail.com?subject=Portfolio%20enquiry" }><Mail size={17} /> Email me</a>
-            <a className="button button-outline" href={ github } target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
+            <a className="button button-primary" href="mailto:osbertaygemang@gmail.com?subject=Portfolio%20enquiry"><Mail size={17} /> Email me</a>
+            <a className="button button-outline" href={github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
           </div>
-          <a className="email-line" href={ "mailto:osbertaygemang@gmail.com" }>osbertaygemang@gmail.com <ArrowUpRight size={15} /></a>
-          <p className="email-line"><a href={ "tel:+233558256841" }>+233 55 825 6841</a> · <a href={ "https://www.linkedin.com/in/%F0%9D%90%8E%F0%9D%90%AC%F0%9D%90%9B%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%AD-%F0%9D%90%80%F0%9D%90%A0%F0%9D%90%B2%F0%9D%90%9E%F0%9D%90%A6%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A0-%F0%9D%90%89%F0%9D%90%AB-b0b47835a" } target="_blank" rel="noreferrer">LinkedIn</a></p>
+          <a className="email-line" href="mailto:osbertaygemang@gmail.com">osbertaygemang@gmail.com <ArrowUpRight size={15} /></a>
+          <p className="email-line"><a href="tel:+233558256841">+233 55 825 6841</a> · <a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
