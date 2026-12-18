@@ -51,6 +51,16 @@ export const projects: Project[] = [
   },
   {
     number: "04",
+    title: "SPOTLESS DATA",
+    category: "Digital Solutions · E-commerce",
+    description:
+      "A digital platform in development for mobile data bundle sales, including data-package presentation and customer transaction workflows.",
+    technologies: ["JavaScript", "Web Development", "Digital Commerce"],
+    status: "In development",
+    featured: true
+  },
+  {
+    number: "05",
     title: "Offline-First Computing System",
     category: "Software Engineering · Distributed Systems",
     description:
@@ -83,8 +93,8 @@ export const projects: Project[] = [
 
 export const skillGroups = [
   {
-    title: "Software development",
-    description: "Application development, programming fundamentals, and practical product engineering.",
+    title: "Programming & web development",
+    description: "Programming fundamentals, frontend development, and practical web application engineering.",
     skills: ["Python", "JavaScript", "PHP", "C/C++", "React", "Node.js", "Express.js"]
   },
   {
@@ -93,13 +103,13 @@ export const skillGroups = [
     skills: ["Python", "AI Concepts", "Machine Learning", "Data Processing"]
   },
   {
-    title: "Databases & systems",
-    description: "Application data, geospatial information, APIs, and system reliability.",
+    title: "Databases & IT systems",
+    description: "Relational data, geospatial information, APIs, and practical technical support.",
     skills: ["MySQL", "PostgreSQL", "PostGIS", "SQL", "REST APIs"]
   },
   {
-    title: "Tools & workflow",
-    description: "Collaborative development and modern engineering practices.",
+    title: "Tools & IT support",
+    description: "Collaborative development tools, deployment platforms, and end-user technical support.",
     skills: ["Git", "GitHub", "Vercel", "Render", "Troubleshooting", "System maintenance"]
   }
 ];
