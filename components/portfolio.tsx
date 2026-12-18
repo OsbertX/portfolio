@@ -1,0 +1,259 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import { motion } from "framer-motion";
+import {
+  ArrowDown,
+  ArrowRight,
+  ArrowUpRight,
+  BriefcaseBusiness,
+  Check,
+  Code2,
+  Github,
+  Linkedin,
+  Mail,
+  Menu,
+  Moon,
+  Sparkles,
+  Sun,
+  X
+} from "lucide-react";
+import { projects, skillGroups, type Project } from "@/data/projects";
+
+const email = "osbertaygemang@gmail.com";
+const github = "https://github.com/OsbertX";
+const linkedin = "https://www.linkedin.com/";
+
+const filters = ["All", "Software", "AI & Data", "Academic"];
+
+function projectMatches(project: Project, filter: string) {
+  if (filter === "All") return true;
+  if (filter === "Software") return /software|digital|proptech|distributed/i.test(project.category);
+  if (filter === "AI & Data") return /artificial intelligence|data/i.test(project.category);
+  return /academic/i.test(project.category);
+}
+
+export default function Portfolio() {
+  const [filter, setFilter] = useState("All");
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [light, setLight] = useState(false);
+  const visibleProjects = useMemo(
+    () => projects.filter((project) => projectMatches(project, filter)),
+    [filter]
+  );
+
+  const navItems = [
+    ["About", "#about"],
+    ["Skills", "#skills"],
+    ["Projects", "#projects"],
+    ["Journey", "#journey"],
+    ["Contact", "#contact"]
+  ];
+
+  return (
+    <main className={light ? "site light" : "site"}>
+      <div className="ambient ambient-one" />
+      <div className="ambient ambient-two" />
+      <header className="topbar">
+        <a className="brand" href="#home" aria-label="OsbertX home">
+          <span className="brand-mark">O<span>.</span></span>
+          <span>OSBERT<span className="muted">X</span></span>
+        </a>
+        <nav className={menuOpen ? "nav-links nav-open" : "nav-links"} aria-label="Main navigation">
+          {navItems.map(([label, href]) => (
+            <a key={label} href={href} onClick={() => setMenuOpen(false)}>{label}</a>
+          ))}
+        </nav>
+        <div className="top-actions">
+          <button className="icon-button" onClick={() => setLight(!light)} aria-label="Toggle color theme">
+            {light ? <Moon size={17} /> : <Sun size={17} />}
+          </button>
+          <a className="button button-small button-outline desktop-contact" href="#contact">Let&apos;s talk <ArrowUpRight size={15} /></a>
+          <button className="icon-button mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
+            {menuOpen ? <X size={19} /> : <Menu size={19} />}
+          </button>
+        </div>
+      </header>
+
+      <section className="hero section-wrap" id="home">
+        <motion.div
+          className="hero-copy"
+          initial={{ opacity: 0, y: 22 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65 }}
+        >
+          <div className="eyebrow"><span className="status-dot" /> OPEN TO INTERNSHIP & CAREER OPPORTUNITIES</div>
+          <p className="hero-pretitle">Hello, I&apos;m</p>
+          <h1>Osbert Agyemang <span>Jr.</span></h1>
+          <h2>Software Developer <span className="accent">·</span> Digital Solutions Specialist <span className="accent">·</span> AI Engineer</h2>
+          <p className="hero-description">
+            I&apos;m a computer science student interested in building useful software,
+            solving real-world problems, and exploring how intelligent technologies
+            can make digital solutions more accessible.
+          </p>
+          <div className="hero-actions">
+            <a className="button button-primary" href="#projects">Explore my work <ArrowRight size={17} /></a>
+            <a className="button button-outline" href="#contact">Get in touch <Mail size={16} /></a>
+          </div>
+          <div className="social-row">
+            <a href={github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a>
+            <a href={linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a>
+            <a href={`mailto:${email}`}><Mail size={17} /> Email</a>
+          </div>
+        </motion.div>
+
+        <motion.div
+          className="hero-visual"
+          initial={{ opacity: 0, scale: 0.94 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.12 }}
+        >
+          <div className="visual-grid" />
+          <div className="orbit orbit-a" />
+          <div className="orbit orbit-b" />
+          <div className="profile-core">
+            <div className="core-icon"><Code2 size={45} strokeWidth={1.35} /></div>
+            <span className="core-label">BUILD · LEARN · CREATE</span>
+            <strong>OSBERT<span>X</span></strong>
+            <small>Turning ideas into digital solutions.</small>
+          </div>
+          <div className="float-chip chip-top"><Code2 size={15} /> Software</div>
+          <div className="float-chip chip-right"><Sparkles size={15} /> AI & Innovation</div>
+          <div className="float-chip chip-bottom"><BriefcaseBusiness size={15} /> Digital solutions</div>
+          <div className="visual-caption">Curiosity-driven. Solution-focused.</div>
+        </motion.div>
+        <a className="scroll-cue" href="#about"><ArrowDown size={15} /> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section className="section-wrap about-section" id="about">
+        <div className="section-heading">
+          <span className="section-kicker">01 / ABOUT</span>
+          <h2>Building with purpose.<br /><span className="gradient-text">Learning without limits.</span></h2>
+        </div>
+        <div className="about-grid">
+          <div className="about-copy">
+            <p className="lead">
+              I&apos;m Osbert, a computer science student and aspiring software
+              developer focused on turning ideas into practical technology.
+            </p>
+            <p>
+              My interests span full-stack software development, digital product
+              creation, artificial intelligence, and systems that solve everyday
+              challenges. I enjoy learning by building, collaborating with others,
+              and improving my engineering skills through practical projects.
+            </p>
+            <p>
+              I&apos;m currently developing my technical portfolio and seeking
+              opportunities to contribute, learn from experienced teams, and grow
+              into a well-rounded engineer.
+            </p>
+            <a className="text-link" href="#contact">Let&apos;s connect <ArrowUpRight size={16} /></a>
+          </div>
+          <div className="about-note">
+            <div className="note-icon"><Sparkles size={20} /></div>
+            <span className="section-kicker">MY APPROACH</span>
+            <h3>Technology should solve meaningful problems.</h3>
+            <p>I value curiosity, consistency, collaboration, and thoughtful engineering over technology for its own sake.</p>
+            <div className="note-bottom"><span>BASED IN</span><strong>Ghana 🇬🇭</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-wrap skills-section" id="skills">
+        <div className="section-heading">
+          <span className="section-kicker">02 / CAPABILITIES</span>
+          <h2>Tools I use to <span className="gradient-text">bring ideas to life.</span></h2>
+          <p className="section-intro">A growing toolkit across software engineering, data, and intelligent systems.</p>
+        </div>
+        <div className="skills-grid">
+          {skillGroups.map((group, index) => (
+            <motion.article className="skill-card" key={group.title} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.08 }}>
+              <span className="skill-index">0{index + 1}</span>
+              <h3>{group.title}</h3>
+              <p>{group.description}</p>
+              <div className="tag-list">{group.skills.map((skill) => <span className="tag" key={skill}>{skill}</span>)}</div>
+            </motion.article>
+          ))}
+        </div>
+        <p className="fine-print">Skills shown represent areas of experience and active learning; proficiency varies by technology.</p>
+      </section>
+
+      <section className="section-wrap projects-section" id="projects">
+        <div className="section-heading project-heading">
+          <div>
+            <span className="section-kicker">03 / SELECTED WORK</span>
+            <h2>Projects & <span className="gradient-text">experiments.</span></h2>
+            <p className="section-intro">A selection of academic work, active builds, and ideas I&apos;m exploring.</p>
+          </div>
+          <a className="text-link all-work" href={github} target="_blank" rel="noreferrer">GitHub profile <ArrowUpRight size={16} /></a>
+        </div>
+        <div className="filter-row" role="group" aria-label="Filter projects">
+          {filters.map((item) => (
+            <button key={item} className={filter === item ? "filter active" : "filter"} onClick={() => setFilter(item)}>{item}</button>
+          ))}
+        </div>
+        <div className="projects-grid">
+          {visibleProjects.map((project, index) => (
+            <motion.article className="project-card" key={project.number} layout initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.06 }}>
+              <div className="project-top"><span className="project-number">{project.number} / 05</span><span className="project-status"><i />{project.status}</span></div>
+              <div className="project-art"><div className="art-orbit" /><div className="art-symbol">{project.number === "01" ? "⌂" : project.number === "02" ? "↔" : project.number === "03" ? "◈" : project.number === "04" ? "✳" : "{ }"}</div><span className="art-label">OSBERTX / PROJECT {project.number}</span></div>
+              <span className="project-category">{project.category}</span>
+              <h3>{project.title}</h3>
+              <p>{project.description}</p>
+              <div className="tag-list project-tags">{project.technologies.map((technology) => <span className="tag" key={technology}>{technology}</span>)}</div>
+              {project.href ? <a className="project-link" href={project.href} target="_blank" rel="noreferrer">View repository <ArrowUpRight size={16} /></a> : <span className="project-link muted-link">Project details coming as work progresses</span>}
+            </motion.article>
+          ))}
+        </div>
+        <p className="fine-print">Project statuses are shown transparently. Planned concepts are not represented as completed applications.</p>
+      </section>
+
+      <section className="section-wrap journey-section" id="journey">
+        <div className="section-heading">
+          <span className="section-kicker">04 / THE JOURNEY</span>
+          <h2>Learning, building, <span className="gradient-text">evolving.</span></h2>
+        </div>
+        <div className="journey-card">
+          <div className="journey-marker"><span /></div>
+          <div>
+            <span className="section-kicker">EDUCATION</span>
+            <h3>Computer Science</h3>
+            <p className="journey-meta">Tertiary education · Ghana</p>
+            <p>Developing a foundation in computing, programming, software engineering, and problem-solving through coursework and collaborative projects.</p>
+          </div>
+          <div className="journey-badge">CURRENT</div>
+        </div>
+        <div className="journey-card">
+          <div className="journey-marker"><span /></div>
+          <div>
+            <span className="section-kicker">CURRENT FOCUS</span>
+            <h3>Practical software engineering</h3>
+            <p>Building projects, strengthening programming fundamentals, exploring AI, and developing the habits needed to contribute effectively to engineering teams.</p>
+          </div>
+          <div className="journey-badge">IN PROGRESS</div>
+        </div>
+        <p className="fine-print">Institution name, programme dates, certificates, and employment history can be added when confirmed.</p>
+      </section>
+
+      <section className="section-wrap contact-section" id="contact">
+        <div className="contact-panel">
+          <div className="contact-glow" />
+          <span className="section-kicker">05 / GET IN TOUCH</span>
+          <h2>Have an opportunity<br />or an idea to <span className="gradient-text">build?</span></h2>
+          <p>I&apos;m interested in software development internships, entry-level opportunities, meaningful collaborations, and projects that create practical impact.</p>
+          <div className="contact-actions">
+            <a className="button button-primary" href={`mailto:${email}?subject=Portfolio%20enquiry`}> <Mail size={17} /> Email me</a>
+            <a className="button button-outline" href={github} target="_blank" rel="noreferrer}><Github size={17} /> GitHub</a>
+          </div>
+          <a className="email-line" href={`mailto:${email}`}>{email} <ArrowUpRight size={15} /></a>
+        </div>
+      </section>
+
+      <footer className="footer section-wrap">
+        <a className="brand" href="#home"><span className="brand-mark">O<span>.</span></span><span>OSBERT<span className="muted">X</span></span></a>
+        <p>Designed & built with curiosity by Osbert Agyemang Jr.</p>
+        <span className="copyright">© {new Date().getFullYear()} OSBERTX</span>
+      </footer>
+    </main>
+  );
+}
